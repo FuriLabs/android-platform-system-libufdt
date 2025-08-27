@@ -1,18 +1,18 @@
 Source: android-platform-system-libufdt
 Section: devel
 Priority: optional
-Maintainer: Eugenio Paolantonio (g7) <me@medesimo.eu>
-Build-Depends: debhelper (>=13~),
+Maintainer: Bardia Moshiri <bardia@furilabs.com>
+Build-Depends: debhelper-compat (= 13),
                dh-python,
                python3-all-dev,
                dpkg-dev,
                libfdt-dev,
                dh-exec,
 X-Python-Version: >= 3.8
-Standards-Version: 4.2.1
+Standards-Version: 4.7.0
 Homepage: https://android.googlesource.com/platform/system/libufdt
-Vcs-Git: https://github.com/droidian/android-platform-system-libufdt.git
-Vcs-Browser: https://github.com/droidian/android-platform-system-libufdt.git
+Vcs-Git: https://github.com/furilabs/android-platform-system-libufdt.git
+Vcs-Browser: https://github.com/furilabs/android-platform-system-libufdt.git
 
 Package: android-sdk-ufdt-tests
 Architecture: i386 amd64 armhf arm64
